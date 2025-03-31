@@ -10,7 +10,7 @@ Welcome to the ex250331 wiki!
 * 	printf("%d + %d = %d\n", 1, 2, 3);
 * 	printf("%d + %d = %d\n", 1, 2, 1+2);
 * }
-**위에 두개 다 같음**
+* **위에 두개 다 같음**
 
 * #include <stdio.h>
 * int main()
@@ -44,7 +44,7 @@ Welcome to the ex250331 wiki!
 * sizeof는 크기를 구함 ( 바이트 )
 
 *** 
-* 수치 형식은 정수랑 실수 두개로 나뉨
+* **수치 형식은 정수랑 실수 두개로 나뉨**
 * char, short, int, long, float, double (1B, 2B, 4B, 4B, 4B, 8B)
 
 * #include <stdio.h>
